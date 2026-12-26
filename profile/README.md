@@ -6,9 +6,11 @@
     />
 </p>
 
-<h3 align="center">No black boxes.</h3>
+<h3 align="center">Tools you can see inside.</h3>
 
-Leraniode makes developer tools you can see inside: what they do, why they did it, and where they stop.
+What they do, why they did it, and where they stop.
+
+Leraniode makes them for people who build, design, create and plan: developers, designers, creators and product teams. The first ones are for developers.
 
 ## Try today
 
