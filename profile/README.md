@@ -23,5 +23,9 @@ Leraniode makes them for people who build, design, create and plan: developers, 
 - **[x](https://github.com/leraniode/x)**: shared and experimental packages.
 
 <p align="center">
+    <a href="https://x.com/leraniode"><img src="https://raw.githubusercontent.com/leraniode/metabox/main/badges/follow-on-x.svg" alt="follow on X" /></a>
+</p>
+
+<p align="center">
     <em>deliberate edge of software</em>
 </p>
