@@ -15,7 +15,7 @@ Leraniode makes them for people who build, design, create and plan: developers, 
 ## Try today
 
 - **[Wondertone](https://github.com/leraniode/wondertone)**: describe a colour by its light, vibrancy, hue and energy, and get the exact value. A Go library, pre-v1.
-- **[Imnetia](https://github.com/leraniode/imnetia)**: question answering for small hardware that names the knowledge behind every answer. Go, experimental.
+- **[Imnetia](https://github.com/leraniode/imnetia)**: deterministic, traceable intelligence for small hardware. Every answer names the knowledge behind it. Go, experimental.
 
 ## Around them
 
